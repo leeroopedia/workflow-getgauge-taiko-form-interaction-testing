@@ -1,0 +1,2 @@
+This is a sample file used for testing file upload functionality.
+It contains plain text content for validation purposes.

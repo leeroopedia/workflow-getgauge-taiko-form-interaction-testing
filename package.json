@@ -1,0 +1,17 @@
+{
+  "name": "workflow-getgauge-taiko-form-interaction-testing",
+  "version": "1.0.0",
+  "description": "Automated form interaction testing using Gauge and Taiko",
+  "scripts": {
+    "test": "gauge run specs/",
+    "test:headed": "HEADLESS=false gauge run specs/",
+    "test:parallel": "gauge run --parallel -n 4 specs/",
+    "lint": "eslint tests/"
+  },
+  "dependencies": {
+    "taiko": "^1.4.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0"
+  }
+}
